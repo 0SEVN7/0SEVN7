@@ -9,7 +9,7 @@
   <p style="white-space: pre-wrap; line-height: 1.8;">
 ${\color{#B36F7D}\text{❛　𝙎e𝙫}}$ ⠀ ${\color{#B89D96}\text{o𝗿}}$ ⠀ ${\color{#B36F7D}\text{𝘈𝙡𝘦𝙭　𓏼}}$
 
-${\color{#425964}\text{ʿʿ　 𝗮n𝘆 𝙥𝘳𝙣𝘴 }}$ ${\color{#B89D96}\text{◡◡}}$ ⠀ ${\color{#425964}\text{𝟭8 𝘆o   ̣̣̣　}}$ 
+${\color{#425964}\text{ʿʿ　 𝗵e  ๋࣭  𝙩𝘩𝙚𝘺 }}$ ${\color{#B89D96}\text{◡◡}}$ ⠀ ${\color{#425964}\text{𝟭8 𝘆o   ̣̣̣　}}$ 
 
 ${\color{#B36F7D}\text{໑ ໊  𝙖𝘥𝙝𝘥}}$ ⠀ ${\color{#B89D96}\text{(˶ˆᗜˆ˵) }}$ ⠀ ${\color{#B36F7D}\text{𝘦𝙣𝘨 𓈒 𝙚𝘴𝙥ㅤ꒱ㅤֹ  ׅ}}$ 
 

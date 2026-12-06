@@ -7,11 +7,14 @@
   <div align="center">
 
   <p style="white-space: pre-wrap; line-height: 1.8;">
-${\color{#B36F7D}\text{Sev}}$ ⠀ ${\color{#B89D96}\text{or}}$ ⠀ ${\color{#B36F7D}\text{Alex}}$
+${\color{#B36F7D}\text{𝙎e𝙫}}$ ⠀ ${\color{#B89D96}\text{o𝗿}}$ ⠀ ${\color{#B36F7D}\text{𝘈𝙡𝘦𝙭}}$
 
 ${\color{#425964}\text{any prns}}$ ${\color{#B89D96}\text{/}}$ ⠀ ${\color{#425964}\text{18 yo}}$ 
 
-${\color{#B36F7D}\text{eng . esp}}$ ⠀ ${\color{#B89D96}\text{✧}}$ ⠀ ${\color{#B36F7D}\text{taken}}$ ⠀ 
+${\color{#B36F7D}\text{𝘢𝘥𝘩𝘥}}$ ⠀ ${\color{#B89D96}\text{✧}}$ ⠀ ${\color{#B36F7D}\text{𝘦𝘯𝘨 . 𝘦𝘴𝘱}}$ 
+
+${\color{#B36F7D}\text{𝘛𝘢𝘬𝘦𝘯}}$ ⠀ ${\color{#B89D96}\text{✧}}$ ⠀ ${\color{#B36F7D}\text{007𝘯7 𝘧𝘪𝘤𝘬𝘪𝘯}}$ 
+⠀ 
 
 <img src="https://64.media.tumblr.com/3eb43264f21d94d0a115cea43adbabed/6bc8ef32d5100637-e1/s2048x3072/468eeb32b425d0dd3115e3133355ba1f800a55c7.pnj" width="550">ㅤ 
 

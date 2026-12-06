@@ -13,11 +13,11 @@ ${\color{#C2BFAF}\text{any prns}}$ ${\color{#E2E6DE}\text{/}}$ ⠀ ${\color{#D6D
 
 ${\color{#E2E6DE}\text{eng . esp}}$ ⠀ ${\color{#B2A792}\text{✧}}$ ⠀ ${\color{#E2E6DE}\text{taken}}$ ⠀ 
 
+<img src="https://64.media.tumblr.com/3eb43264f21d94d0a115cea43adbabed/6bc8ef32d5100637-e1/s2048x3072/468eeb32b425d0dd3115e3133355ba1f800a55c7.pnj" width="550">ㅤ 
+
+
 <a href="https://sev0n7.straw.page/"> <img src="https://64.media.tumblr.com/c9157c9a76e8a1d15f6f1a5b6f2c720f/6bc8ef32d5100637-9f/s1280x1920/88670665e0cf9eeb67d707a75e7b01adc42b18c9.pnj" width="80"> 
 <a href="https://sevn7.atabook.org/"> <img src="https://64.media.tumblr.com/0fd79c130a4abe67ca37638c633390c6/6bc8ef32d5100637-82/s1280x1920/c09ca267ead9a8d47c2c86852973cf5cf94fbaff.pnj" width="80"> 
 <a href="https://en.pronouns.page/@0SEVN7"> <img src="https://64.media.tumblr.com/690db36aae88e4385c7716d06fb3ae74/6bc8ef32d5100637-7f/s1280x1920/fe7040a375b1381fd7bf601e618e9005b46274ea.pnj" width="80">
-
-
-<img src="https://64.media.tumblr.com/3eb43264f21d94d0a115cea43adbabed/6bc8ef32d5100637-e1/s2048x3072/468eeb32b425d0dd3115e3133355ba1f800a55c7.pnj" width="550">ㅤ 
 
 

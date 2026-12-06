@@ -7,7 +7,7 @@
   <div align="center">
 
   <p style="white-space: pre-wrap; line-height: 1.8;">
-${\color{#B36F7D}\text{❛ 𝙎e𝙫}}$ ⠀ ${\color{#B89D96}\text{o𝗿}}$ ⠀ ${\color{#B36F7D}\text{𝘈𝙡𝘦𝙭　𓏼}}$
+${\color{#B36F7D}\text{❛　𝙎e𝙫}}$ ⠀ ${\color{#B89D96}\text{o𝗿}}$ ⠀ ${\color{#B36F7D}\text{𝘈𝙡𝘦𝙭　𓏼}}$
 
 ${\color{#425964}\text{ʿʿ　 𝗮n𝘆 𝙥𝘳𝙣𝘴 }}$ ${\color{#B89D96}\text{◡◡}}$ ⠀ ${\color{#425964}\text{𝟭8 𝘆o   ̣̣̣　}}$ 
 
